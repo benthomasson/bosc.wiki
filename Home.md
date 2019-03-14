@@ -1,3 +1,4 @@
 Welcome to the bosc wiki!
 
-Blalbalblablal
+Pipenv Info:
+https://thoughtbot.com/blog/how-to-manage-your-python-projects-with-pipenv
