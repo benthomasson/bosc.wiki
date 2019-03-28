@@ -92,5 +92,26 @@ IPython 7.4.0 -- An enhanced Interactive Python. Type '?' for help.
 ipython
 %logstart foo.py # interactive develop and save to a script
 %ed # open your $EDITOR and then run the code when you save
+%pwd
+%ls
+%cd /tmp
+%cd -
+```
 
+
+### VIM
+
+```
+  syntax on
+  filetype plugin indent on
+  set nu
+  syntax on
+  set tabstop=4
+  set expandtab
+  set shiftwidth=4
+  set softtabstop=4
+  set ruler
+  set hlsearch
+  set noswapfile
+  set wildignore=*.swp,*.bak,*.pyc,*.class
 ```
