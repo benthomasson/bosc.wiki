@@ -99,7 +99,7 @@ ipython
 ```
 
 
-### VIM
+### Vim
 
 ```
   syntax on
