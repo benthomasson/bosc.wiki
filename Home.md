@@ -38,3 +38,8 @@ pipenv install greenlet
 run_server
 open http://localhost:8080/static/index.html
 ```
+
+
+### pkg_resources
+
+https://setuptools.readthedocs.io/en/latest/pkg_resources.html#package-discovery-and-resource-access-using-pkg-resources
