@@ -58,3 +58,11 @@ pipenv install --dev -r requirements_dev.txt
 ```
 pipenv install --dev ipython
 ```
+
+
+### New Terminal Window
+
+```
+cd bosc2
+pipenv shell 
+```
