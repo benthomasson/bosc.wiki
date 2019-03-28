@@ -79,7 +79,7 @@ which ipython
 ipython --version
 7.4
 ipython
-# header
+# header should look like that:
 Python 3.6.5 (default, May 31 2018, 15:01:05) 
 Type 'copyright', 'credits' or 'license' for more information
 IPython 7.4.0 -- An enhanced Interactive Python. Type '?' for help.
