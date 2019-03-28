@@ -85,3 +85,12 @@ Type 'copyright', 'credits' or 'license' for more information
 IPython 7.4.0 -- An enhanced Interactive Python. Type '?' for help.
 
 ```
+
+### IPython Magic Command
+
+```
+ipython
+%logstart foo.py # interactive develop and save to a script
+%ed # open your $EDITOR and then run the code when you save
+
+```
