@@ -12,6 +12,7 @@ https://p5js.org/learn/
 IPython:
 https://ipython.org/documentation.html
 
+### Get started with a new environment
 
 ```git clone git@github.com:benthomasson/bosc.git bosc2
 cd bosc2
@@ -20,5 +21,20 @@ git checkout ben
 pipenv --three
 pipenv install
 pipenv shell
+pip install -e .
 
+```
+
+
+### Add a missing dependency
+
+```
+pipenv install greenlet
+```
+
+
+### run_server
+```
+run_server
+open http://localhost:8080/static/index.html
 ```
