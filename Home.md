@@ -76,5 +76,12 @@ which ipython
 /Users/bthomass/env/bosc2-HDzNwp8l/bin/ipython
 # copy/paste that into the terminal
 /Users/bthomass/env/bosc2-HDzNwp8l/bin/ipython
+ipython --version
+7.4
+ipython
+# header
+Python 3.6.5 (default, May 31 2018, 15:01:05) 
+Type 'copyright', 'credits' or 'license' for more information
+IPython 7.4.0 -- An enhanced Interactive Python. Type '?' for help.
 
 ```
