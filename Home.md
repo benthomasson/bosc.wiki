@@ -66,3 +66,15 @@ pipenv install --dev ipython
 cd bosc2
 pipenv shell 
 ```
+
+
+### WTF IPython
+
+```
+which ipython
+# Returns this:
+/Users/bthomass/env/bosc2-HDzNwp8l/bin/ipython
+# copy/paste that into the terminal
+/Users/bthomass/env/bosc2-HDzNwp8l/bin/ipython
+
+```
